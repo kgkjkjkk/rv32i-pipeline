@@ -1,2 +1,6 @@
 build/
 __pycache__/
+*.hex
+params.vh
+trace.vcd
+hazard

@@ -18,3 +18,10 @@ jobs:
           vvp hazard | tee result.log
           grep -Fx HAZARD_UNIT_PASS result.log
           ! grep -q _FAIL result.log
+      - run: bash tb/run.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: core-traces
+          path: |
+            build/*.log
+            build/*.vcd
