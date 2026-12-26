@@ -12,13 +12,13 @@ def emit(name, word, rd=0, value=0, skip=False):
 emit("ADDI", 0xffd00093, 1, -3)
 emit("ADDI", 0x00200113, 2, 2)
 for name, fun, value in [
-    ("ADD",0,-1),("SUB",0x400,-5),("SLL",1,-12),("SLT",2,1),
-    ("SLTU",3,0),("XOR",4,-1),("SRL",5,0x3fffffff),("SRA",0x405,-1),
+    ("ADD",0,-1),("SUB",0x40000,-5),("SLL",1,-12),("SLT",2,1),
+    ("SLTU",3,0),("XOR",4,-1),("SRL",5,0x3fffffff),("SRA",0x40005,-1),
     ("OR",6,-1),("AND",7,0)]:
     emit(name,(fun<<12)|0x002081b3,3,value)
 for name, fun, value in [
     ("SLLI",1,-12),("SLTI",2,1),("SLTIU",3,0),("XORI",4,-1),
-    ("SRLI",5,0x3fffffff),("SRAI",0x405,-1),("ORI",6,-1),("ANDI",7,0)]:
+    ("SRLI",5,0x3fffffff),("SRAI",0x40005,-1),("ORI",6,-1),("ANDI",7,0)]:
     emit(name,(fun<<12)|0x00208193,3,value)
 emit("LUI",0x00001237,4,4096)
 emit("AUIPC",0x00001297,5,4096+4*len(words))

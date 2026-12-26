@@ -1,0 +1,797 @@
+{
+  "mode": "full",
+  "status": "PASS",
+  "passed": 14,
+  "failed": 0,
+  "first_seed": 1342242816,
+  "random_count": 128,
+  "groups": {
+    "alu": "PASS",
+    "immediate": "PASS",
+    "decoder": "PASS",
+    "registers": "PASS",
+    "stress": "PASS",
+    "compare": "PASS",
+    "hazard": "PASS",
+    "lsu": "PASS",
+    "exceptions": "PASS",
+    "drain": "PASS",
+    "raw": "PASS",
+    "closure": "PASS",
+    "timeout": "PASS",
+    "integration": "PASS"
+  },
+  "coverage": {
+    "instructions": {
+      "ADD": 1076,
+      "ADDI": 11333,
+      "AND": 903,
+      "ANDI": 883,
+      "AUIPC": 1435,
+      "BEQ": 2188,
+      "BGE": 2077,
+      "BGEU": 2077,
+      "BLT": 2077,
+      "BLTU": 2077,
+      "BNE": 2617,
+      "FENCE": 547,
+      "JAL": 1050,
+      "JALR": 1043,
+      "LB": 2757,
+      "LBU": 2755,
+      "LH": 1637,
+      "LHU": 1638,
+      "LUI": 4327,
+      "LW": 2260,
+      "OR": 914,
+      "ORI": 954,
+      "SB": 2597,
+      "SH": 1558,
+      "SLL": 902,
+      "SLLI": 845,
+      "SLT": 924,
+      "SLTI": 930,
+      "SLTIU": 882,
+      "SLTU": 907,
+      "SRA": 858,
+      "SRAI": 987,
+      "SRL": 879,
+      "SRLI": 932,
+      "SUB": 1032,
+      "SW": 4603,
+      "XOR": 892,
+      "XORI": 948
+    },
+    "causes": {
+      "0": 6,
+      "1": 10,
+      "2": 8,
+      "3": 6,
+      "4": 5,
+      "5": 285,
+      "6": 4,
+      "7": 24,
+      "8": 7
+    },
+    "branches": {
+      "BEQ": [
+        1574,
+        614
+      ],
+      "BNE": [
+        761,
+        1856
+      ],
+      "BLT": [
+        1362,
+        715
+      ],
+      "BGE": [
+        696,
+        1381
+      ],
+      "BLTU": [
+        1342,
+        735
+      ],
+      "BGEU": [
+        726,
+        1351
+      ]
+    },
+    "lanes": {
+      "LB": [
+        692,
+        685,
+        681,
+        699
+      ],
+      "LH": [
+        854,
+        0,
+        783,
+        0
+      ],
+      "LW": [
+        2260,
+        0,
+        0,
+        0
+      ],
+      "LBU": [
+        684,
+        691,
+        701,
+        679
+      ],
+      "LHU": [
+        856,
+        0,
+        782,
+        0
+      ],
+      "SB": [
+        628,
+        659,
+        653,
+        657
+      ],
+      "SH": [
+        808,
+        0,
+        750,
+        0
+      ],
+      "SW": [
+        4603,
+        0,
+        0,
+        0
+      ]
+    },
+    "normal": 69301,
+    "traps": 355,
+    "seeds": {
+      "0x50010000": {
+        "C": 385,
+        "reference_cycles": 5266,
+        "pipeline_cycles": 4082
+      },
+      "0x50010001": {
+        "C": 628,
+        "reference_cycles": 9536,
+        "pipeline_cycles": 7435
+      },
+      "0x50010002": {
+        "C": 512,
+        "reference_cycles": 8956,
+        "pipeline_cycles": 6903
+      },
+      "0x50010003": {
+        "C": 624,
+        "reference_cycles": 11695,
+        "pipeline_cycles": 9510
+      },
+      "0x50010004": {
+        "C": 506,
+        "reference_cycles": 7059,
+        "pipeline_cycles": 5240
+      },
+      "0x50010005": {
+        "C": 626,
+        "reference_cycles": 9405,
+        "pipeline_cycles": 7859
+      },
+      "0x50010006": {
+        "C": 623,
+        "reference_cycles": 10529,
+        "pipeline_cycles": 8590
+      },
+      "0x50010007": {
+        "C": 633,
+        "reference_cycles": 11728,
+        "pipeline_cycles": 9622
+      },
+      "0x50010008": {
+        "C": 515,
+        "reference_cycles": 6907,
+        "pipeline_cycles": 4938
+      },
+      "0x50010009": {
+        "C": 628,
+        "reference_cycles": 9606,
+        "pipeline_cycles": 7571
+      },
+      "0x5001000a": {
+        "C": 508,
+        "reference_cycles": 8551,
+        "pipeline_cycles": 6982
+      },
+      "0x5001000b": {
+        "C": 393,
+        "reference_cycles": 7324,
+        "pipeline_cycles": 5877
+      },
+      "0x5001000c": {
+        "C": 389,
+        "reference_cycles": 5188,
+        "pipeline_cycles": 4012
+      },
+      "0x5001000d": {
+        "C": 509,
+        "reference_cycles": 7731,
+        "pipeline_cycles": 5985
+      },
+      "0x5001000e": {
+        "C": 504,
+        "reference_cycles": 8342,
+        "pipeline_cycles": 6780
+      },
+      "0x5001000f": {
+        "C": 506,
+        "reference_cycles": 9340,
+        "pipeline_cycles": 7654
+      },
+      "0x50010010": {
+        "C": 390,
+        "reference_cycles": 5256,
+        "pipeline_cycles": 3783
+      },
+      "0x50010011": {
+        "C": 507,
+        "reference_cycles": 7888,
+        "pipeline_cycles": 6034
+      },
+      "0x50010012": {
+        "C": 637,
+        "reference_cycles": 10902,
+        "pipeline_cycles": 8630
+      },
+      "0x50010013": {
+        "C": 509,
+        "reference_cycles": 9560,
+        "pipeline_cycles": 7654
+      },
+      "0x50010014": {
+        "C": 388,
+        "reference_cycles": 5203,
+        "pipeline_cycles": 4090
+      },
+      "0x50010015": {
+        "C": 510,
+        "reference_cycles": 7792,
+        "pipeline_cycles": 6043
+      },
+      "0x50010016": {
+        "C": 512,
+        "reference_cycles": 8623,
+        "pipeline_cycles": 6922
+      },
+      "0x50010017": {
+        "C": 391,
+        "reference_cycles": 7112,
+        "pipeline_cycles": 5720
+      },
+      "0x50010018": {
+        "C": 623,
+        "reference_cycles": 8468,
+        "pipeline_cycles": 6419
+      },
+      "0x50010019": {
+        "C": 391,
+        "reference_cycles": 6099,
+        "pipeline_cycles": 4582
+      },
+      "0x5001001a": {
+        "C": 385,
+        "reference_cycles": 6348,
+        "pipeline_cycles": 5039
+      },
+      "0x5001001b": {
+        "C": 632,
+        "reference_cycles": 11669,
+        "pipeline_cycles": 9568
+      },
+      "0x5001001c": {
+        "C": 627,
+        "reference_cycles": 8740,
+        "pipeline_cycles": 6242
+      },
+      "0x5001001d": {
+        "C": 384,
+        "reference_cycles": 5841,
+        "pipeline_cycles": 4580
+      },
+      "0x5001001e": {
+        "C": 628,
+        "reference_cycles": 10454,
+        "pipeline_cycles": 8570
+      },
+      "0x5001001f": {
+        "C": 623,
+        "reference_cycles": 11460,
+        "pipeline_cycles": 9609
+      },
+      "0x50010020": {
+        "C": 392,
+        "reference_cycles": 5218,
+        "pipeline_cycles": 4020
+      },
+      "0x50010021": {
+        "C": 391,
+        "reference_cycles": 5856,
+        "pipeline_cycles": 4411
+      },
+      "0x50010022": {
+        "C": 392,
+        "reference_cycles": 6617,
+        "pipeline_cycles": 5285
+      },
+      "0x50010023": {
+        "C": 508,
+        "reference_cycles": 9440,
+        "pipeline_cycles": 7766
+      },
+      "0x50010024": {
+        "C": 390,
+        "reference_cycles": 5220,
+        "pipeline_cycles": 3851
+      },
+      "0x50010025": {
+        "C": 614,
+        "reference_cycles": 9367,
+        "pipeline_cycles": 7332
+      },
+      "0x50010026": {
+        "C": 513,
+        "reference_cycles": 8606,
+        "pipeline_cycles": 6781
+      },
+      "0x50010027": {
+        "C": 389,
+        "reference_cycles": 6957,
+        "pipeline_cycles": 5802
+      },
+      "0x50010028": {
+        "C": 637,
+        "reference_cycles": 8905,
+        "pipeline_cycles": 6606
+      },
+      "0x50010029": {
+        "C": 618,
+        "reference_cycles": 9353,
+        "pipeline_cycles": 7537
+      },
+      "0x5001002a": {
+        "C": 518,
+        "reference_cycles": 8682,
+        "pipeline_cycles": 6805
+      },
+      "0x5001002b": {
+        "C": 624,
+        "reference_cycles": 11716,
+        "pipeline_cycles": 9508
+      },
+      "0x5001002c": {
+        "C": 508,
+        "reference_cycles": 6868,
+        "pipeline_cycles": 5303
+      },
+      "0x5001002d": {
+        "C": 619,
+        "reference_cycles": 9649,
+        "pipeline_cycles": 7422
+      },
+      "0x5001002e": {
+        "C": 391,
+        "reference_cycles": 6530,
+        "pipeline_cycles": 5197
+      },
+      "0x5001002f": {
+        "C": 632,
+        "reference_cycles": 11846,
+        "pipeline_cycles": 9656
+      },
+      "0x50010030": {
+        "C": 623,
+        "reference_cycles": 8658,
+        "pipeline_cycles": 6329
+      },
+      "0x50010031": {
+        "C": 388,
+        "reference_cycles": 5998,
+        "pipeline_cycles": 4513
+      },
+      "0x50010032": {
+        "C": 508,
+        "reference_cycles": 8666,
+        "pipeline_cycles": 6922
+      },
+      "0x50010033": {
+        "C": 515,
+        "reference_cycles": 9384,
+        "pipeline_cycles": 7596
+      },
+      "0x50010034": {
+        "C": 633,
+        "reference_cycles": 8626,
+        "pipeline_cycles": 6343
+      },
+      "0x50010035": {
+        "C": 628,
+        "reference_cycles": 9447,
+        "pipeline_cycles": 7398
+      },
+      "0x50010036": {
+        "C": 388,
+        "reference_cycles": 6663,
+        "pipeline_cycles": 5458
+      },
+      "0x50010037": {
+        "C": 628,
+        "reference_cycles": 11790,
+        "pipeline_cycles": 9575
+      },
+      "0x50010038": {
+        "C": 624,
+        "reference_cycles": 8261,
+        "pipeline_cycles": 6308
+      },
+      "0x50010039": {
+        "C": 388,
+        "reference_cycles": 5870,
+        "pipeline_cycles": 4480
+      },
+      "0x5001003a": {
+        "C": 507,
+        "reference_cycles": 8606,
+        "pipeline_cycles": 6823
+      },
+      "0x5001003b": {
+        "C": 504,
+        "reference_cycles": 9224,
+        "pipeline_cycles": 7509
+      },
+      "0x5001003c": {
+        "C": 509,
+        "reference_cycles": 6896,
+        "pipeline_cycles": 5103
+      },
+      "0x5001003d": {
+        "C": 624,
+        "reference_cycles": 9532,
+        "pipeline_cycles": 7523
+      },
+      "0x5001003e": {
+        "C": 506,
+        "reference_cycles": 8609,
+        "pipeline_cycles": 6968
+      },
+      "0x5001003f": {
+        "C": 390,
+        "reference_cycles": 7109,
+        "pipeline_cycles": 5737
+      },
+      "0x50010040": {
+        "C": 501,
+        "reference_cycles": 6840,
+        "pipeline_cycles": 5317
+      },
+      "0x50010041": {
+        "C": 512,
+        "reference_cycles": 7767,
+        "pipeline_cycles": 6113
+      },
+      "0x50010042": {
+        "C": 508,
+        "reference_cycles": 8431,
+        "pipeline_cycles": 6798
+      },
+      "0x50010043": {
+        "C": 390,
+        "reference_cycles": 7062,
+        "pipeline_cycles": 5724
+      },
+      "0x50010044": {
+        "C": 510,
+        "reference_cycles": 6835,
+        "pipeline_cycles": 5346
+      },
+      "0x50010045": {
+        "C": 512,
+        "reference_cycles": 7989,
+        "pipeline_cycles": 5963
+      },
+      "0x50010046": {
+        "C": 633,
+        "reference_cycles": 10775,
+        "pipeline_cycles": 8628
+      },
+      "0x50010047": {
+        "C": 511,
+        "reference_cycles": 9580,
+        "pipeline_cycles": 7727
+      },
+      "0x50010048": {
+        "C": 504,
+        "reference_cycles": 6792,
+        "pipeline_cycles": 5141
+      },
+      "0x50010049": {
+        "C": 627,
+        "reference_cycles": 9659,
+        "pipeline_cycles": 7382
+      },
+      "0x5001004a": {
+        "C": 633,
+        "reference_cycles": 10645,
+        "pipeline_cycles": 8607
+      },
+      "0x5001004b": {
+        "C": 627,
+        "reference_cycles": 11768,
+        "pipeline_cycles": 9401
+      },
+      "0x5001004c": {
+        "C": 388,
+        "reference_cycles": 5304,
+        "pipeline_cycles": 3932
+      },
+      "0x5001004d": {
+        "C": 628,
+        "reference_cycles": 9604,
+        "pipeline_cycles": 7634
+      },
+      "0x5001004e": {
+        "C": 505,
+        "reference_cycles": 8575,
+        "pipeline_cycles": 6603
+      },
+      "0x5001004f": {
+        "C": 511,
+        "reference_cycles": 9526,
+        "pipeline_cycles": 7984
+      },
+      "0x50010050": {
+        "C": 512,
+        "reference_cycles": 6853,
+        "pipeline_cycles": 5108
+      },
+      "0x50010051": {
+        "C": 504,
+        "reference_cycles": 7750,
+        "pipeline_cycles": 6110
+      },
+      "0x50010052": {
+        "C": 512,
+        "reference_cycles": 8588,
+        "pipeline_cycles": 6979
+      },
+      "0x50010053": {
+        "C": 512,
+        "reference_cycles": 9395,
+        "pipeline_cycles": 7618
+      },
+      "0x50010054": {
+        "C": 628,
+        "reference_cycles": 8451,
+        "pipeline_cycles": 6525
+      },
+      "0x50010055": {
+        "C": 638,
+        "reference_cycles": 10014,
+        "pipeline_cycles": 7615
+      },
+      "0x50010056": {
+        "C": 509,
+        "reference_cycles": 8677,
+        "pipeline_cycles": 6849
+      },
+      "0x50010057": {
+        "C": 511,
+        "reference_cycles": 9583,
+        "pipeline_cycles": 7685
+      },
+      "0x50010058": {
+        "C": 618,
+        "reference_cycles": 8678,
+        "pipeline_cycles": 6226
+      },
+      "0x50010059": {
+        "C": 393,
+        "reference_cycles": 5991,
+        "pipeline_cycles": 4566
+      },
+      "0x5001005a": {
+        "C": 505,
+        "reference_cycles": 8700,
+        "pipeline_cycles": 6780
+      },
+      "0x5001005b": {
+        "C": 624,
+        "reference_cycles": 11618,
+        "pipeline_cycles": 9754
+      },
+      "0x5001005c": {
+        "C": 628,
+        "reference_cycles": 8612,
+        "pipeline_cycles": 6400
+      },
+      "0x5001005d": {
+        "C": 629,
+        "reference_cycles": 9811,
+        "pipeline_cycles": 7346
+      },
+      "0x5001005e": {
+        "C": 622,
+        "reference_cycles": 10621,
+        "pipeline_cycles": 8646
+      },
+      "0x5001005f": {
+        "C": 389,
+        "reference_cycles": 7240,
+        "pipeline_cycles": 5818
+      },
+      "0x50010060": {
+        "C": 388,
+        "reference_cycles": 5288,
+        "pipeline_cycles": 3759
+      },
+      "0x50010061": {
+        "C": 391,
+        "reference_cycles": 5856,
+        "pipeline_cycles": 4452
+      },
+      "0x50010062": {
+        "C": 504,
+        "reference_cycles": 8566,
+        "pipeline_cycles": 6850
+      },
+      "0x50010063": {
+        "C": 391,
+        "reference_cycles": 7116,
+        "pipeline_cycles": 5826
+      },
+      "0x50010064": {
+        "C": 508,
+        "reference_cycles": 6932,
+        "pipeline_cycles": 5225
+      },
+      "0x50010065": {
+        "C": 508,
+        "reference_cycles": 7855,
+        "pipeline_cycles": 5951
+      },
+      "0x50010066": {
+        "C": 385,
+        "reference_cycles": 6460,
+        "pipeline_cycles": 5102
+      },
+      "0x50010067": {
+        "C": 507,
+        "reference_cycles": 9444,
+        "pipeline_cycles": 7674
+      },
+      "0x50010068": {
+        "C": 511,
+        "reference_cycles": 7098,
+        "pipeline_cycles": 5399
+      },
+      "0x50010069": {
+        "C": 502,
+        "reference_cycles": 7515,
+        "pipeline_cycles": 5921
+      },
+      "0x5001006a": {
+        "C": 504,
+        "reference_cycles": 8456,
+        "pipeline_cycles": 6964
+      },
+      "0x5001006b": {
+        "C": 508,
+        "reference_cycles": 9339,
+        "pipeline_cycles": 7824
+      },
+      "0x5001006c": {
+        "C": 512,
+        "reference_cycles": 6896,
+        "pipeline_cycles": 5109
+      },
+      "0x5001006d": {
+        "C": 500,
+        "reference_cycles": 7492,
+        "pipeline_cycles": 5931
+      },
+      "0x5001006e": {
+        "C": 507,
+        "reference_cycles": 8456,
+        "pipeline_cycles": 6841
+      },
+      "0x5001006f": {
+        "C": 633,
+        "reference_cycles": 11787,
+        "pipeline_cycles": 9612
+      },
+      "0x50010070": {
+        "C": 623,
+        "reference_cycles": 8375,
+        "pipeline_cycles": 6347
+      },
+      "0x50010071": {
+        "C": 614,
+        "reference_cycles": 9527,
+        "pipeline_cycles": 7383
+      },
+      "0x50010072": {
+        "C": 385,
+        "reference_cycles": 6539,
+        "pipeline_cycles": 5104
+      },
+      "0x50010073": {
+        "C": 385,
+        "reference_cycles": 7096,
+        "pipeline_cycles": 5859
+      },
+      "0x50010074": {
+        "C": 630,
+        "reference_cycles": 8662,
+        "pipeline_cycles": 6536
+      },
+      "0x50010075": {
+        "C": 391,
+        "reference_cycles": 6038,
+        "pipeline_cycles": 4506
+      },
+      "0x50010076": {
+        "C": 512,
+        "reference_cycles": 8634,
+        "pipeline_cycles": 6662
+      },
+      "0x50010077": {
+        "C": 622,
+        "reference_cycles": 11718,
+        "pipeline_cycles": 9602
+      },
+      "0x50010078": {
+        "C": 388,
+        "reference_cycles": 5161,
+        "pipeline_cycles": 3850
+      },
+      "0x50010079": {
+        "C": 385,
+        "reference_cycles": 5785,
+        "pipeline_cycles": 4498
+      },
+      "0x5001007a": {
+        "C": 506,
+        "reference_cycles": 8789,
+        "pipeline_cycles": 6969
+      },
+      "0x5001007b": {
+        "C": 632,
+        "reference_cycles": 11732,
+        "pipeline_cycles": 9651
+      },
+      "0x5001007c": {
+        "C": 388,
+        "reference_cycles": 5246,
+        "pipeline_cycles": 3954
+      },
+      "0x5001007d": {
+        "C": 513,
+        "reference_cycles": 7869,
+        "pipeline_cycles": 5988
+      },
+      "0x5001007e": {
+        "C": 383,
+        "reference_cycles": 6433,
+        "pipeline_cycles": 5203
+      },
+      "0x5001007f": {
+        "C": 386,
+        "reference_cycles": 7161,
+        "pipeline_cycles": 5724
+      }
+    }
+  }
+}
