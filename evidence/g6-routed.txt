@@ -1,0 +1,19 @@
+Basys 3 Rev C | xc7a35tcpg236-1 | Vivado 2018.3 | 2026-12-04
+Original board_top project, selected timing.rpt and utilization.rpt lines.
+Last two SHA-256 digests correspond to timing.rpt and utilization.rpt, respectively.
+board_top.bit SHA-256: 195590424ad8df7742dc676a6e5a0e9f97aa609ad0155f817110b3a67aa9545c
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+     20.756        0.000                      0                 5401        0.023        0.000                      0                 5401        3.000        0.000                       0                  2013  
+  raw_clk   {0.000 20.000}     40.000          25.000          
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+  raw_clk          20.756        0.000                      0                 5401        0.023        0.000                      0                 5401       19.500        0.000                       0                  2009  
+| Slice LUTs              | 2180 |     0 |     20800 | 10.48 |
+| Slice Registers         | 1991 |     0 |     41600 |  4.79 |
+| Slice Registers                            | 1991 |     0 |     41600 |  4.79 |
+| Block RAM Tile    |   12 |     0 |        50 | 24.00 |
+| DSPs      |    0 |     0 |        90 |  0.00 |
+| Bonded IOB                  |   38 |    38 |       106 | 35.85 |
+| MMCME2_ADV |    1 |     0 |         5 | 20.00 |
+| MMCME2_ADV |    1 |               Clock |
+E1745C5A30DF08F4791A42535C38EC07865FB1125188B8C3E40DEDBE6BC66250
+68AA1FE431B81E707E2331509EAFE13B9550A7F637CC48C6F3340D1AD4909D51
