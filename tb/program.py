@@ -12,8 +12,8 @@ def emit(name, word, rd=0, value=0, skip=False):
 emit("ADDI", 0xffd00093, 1, -3)
 emit("ADDI", 0x00200113, 2, 2)
 for name, fun, value in [
-    ("ADD",0,-1),("SUB",0x100,-5),("SLL",1,-12),("SLT",2,1),
-    ("SLTU",3,0),("XOR",4,-1),("SRL",5,0x3fffffff),("SRA",0x105,-1),
+    ("ADD",0,-1),("SUB",0x400,-5),("SLL",1,-12),("SLT",2,1),
+    ("SLTU",3,0),("XOR",4,-1),("SRL",5,0x3fffffff),("SRA",0x405,-1),
     ("OR",6,-1),("AND",7,0)]:
     emit(name,(fun<<12)|0x002081b3,3,value)
 for name, fun, value in [
