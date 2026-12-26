@@ -1,0 +1,20 @@
+name: RTL
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  hazard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: sudo apt-get update && sudo apt-get install -y iverilog
+      - name: Compile both cores and run the hazard test
+        shell: bash
+        run: |
+          iverilog -g2012 -I rtl/common -s tb_rv32i_hazard_unit -o hazard rtl/*/*.v tb/tb_rv32i_hazard_unit.v
+          vvp hazard | tee result.log
+          grep -Fx HAZARD_UNIT_PASS result.log
+          ! grep -q _FAIL result.log

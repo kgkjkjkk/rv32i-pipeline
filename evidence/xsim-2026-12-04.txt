@@ -1,0 +1,6 @@
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+run -all
+random=8192 seed=43010001
+decode_cases=2048 forward_cases=262144
+HAZARD_UNIT_PASS
